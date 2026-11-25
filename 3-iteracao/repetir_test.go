@@ -1,7 +1,10 @@
 package iteracao
 
-import "testing"
-import "fmt"
+ 
+import (
+	"testing"
+	"fmt"
+)
 func TestRepetir(t *testing.T) {
 	repeticoes := Repetir("a", 5)
 	esperado := "aaaaa"
