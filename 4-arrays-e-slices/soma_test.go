@@ -1,4 +1,4 @@
-package main
+package arrays_slices
 
 import (
 	"reflect"
